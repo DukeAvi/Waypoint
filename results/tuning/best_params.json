@@ -1,0 +1,22 @@
+{
+  "model": "xgboost",
+  "best_cv_top1_in_search": 0.8790339051092797,
+  "best_trial": 23,
+  "params": {
+    "n_estimators": 772,
+    "learning_rate": 0.026841776319278636,
+    "max_depth": 11,
+    "min_child_weight": 3.9810085364303833,
+    "subsample": 0.5158655367254964,
+    "colsample_bytree": 0.6106343542109385,
+    "gamma": 0.5160985285138996,
+    "reg_lambda": 1.9484737743141223
+  },
+  "cost": {
+    "trials_total": 24,
+    "trials_complete": 23,
+    "trials_pruned": 1,
+    "search_wall_clock_s_this_run": 0.0,
+    "search_wall_clock_s_all_trials": 11367.519539
+  }
+}

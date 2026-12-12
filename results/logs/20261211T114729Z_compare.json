@@ -1,0 +1,217 @@
+{
+  "stage": "compare",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:47:29.261660+00:00",
+  "finished_utc": "2026-12-11T13:36:22.897404+00:00",
+  "duration_s": 6533.636,
+  "seed": 20261211,
+  "config_hash": "7d2cb531c37e",
+  "config": {
+    "seed": 20261211,
+    "paths": {
+      "data_root": "..\\..\\input\\Student folder",
+      "train_split": "train",
+      "dev_split": "student_test",
+      "results": "results",
+      "artifacts": "artifacts"
+    },
+    "crs": {
+      "epsg": "auto"
+    },
+    "loading": {
+      "lon_range": [
+        -180.0,
+        180.0
+      ],
+      "lat_range": [
+        -80.0,
+        84.0
+      ]
+    },
+    "candidates": {
+      "radius_m": 30.0,
+      "k_nearest": 8,
+      "densify_step_m": 8.0,
+      "fallback_search_m": 250.0,
+      "study_radii_m": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0,
+        40.0,
+        50.0,
+        75.0,
+        100.0
+      ],
+      "study_k": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        16
+      ]
+    },
+    "reference": {
+      "far_threshold_m": 30.0,
+      "max_trip_far_frac": 0.25
+    },
+    "features": {
+      "heading_min_displacement_m": 4.0,
+      "heading_max_window": 5,
+      "context_window": 3,
+      "density_radius_m": 20.0,
+      "groups": [
+        "geometry",
+        "heading",
+        "motion",
+        "context",
+        "topology"
+      ]
+    },
+    "cv": {
+      "n_splits": 5,
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "bootstrap_resamples": 2000
+    },
+    "comparison": {
+      "knn_max_train_rows": 150000,
+      "models": [
+        "logistic",
+        "gaussian_nb",
+        "sgd",
+        "knn",
+        "decision_tree",
+        "random_forest",
+        "extra_trees",
+        "hist_gb",
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "mlp_shallow",
+        "mlp_deep"
+      ]
+    },
+    "selection": {
+      "model": "lightgbm"
+    },
+    "tuning": {
+      "n_trials": 60,
+      "timeout_s": 7200
+    },
+    "hmm": {
+      "emission_weight": 1.0,
+      "distance_weight": 0.0,
+      "sigma_m": 10.0,
+      "beta_m": 5.0,
+      "disconnected_log_penalty": -25.0,
+      "gap_reset_s": 60.0,
+      "max_route_factor": 3.0,
+      "route_slack_m": 60.0,
+      "max_route_m": 3000.0,
+      "backtrack_tolerance_m": 10.0,
+      "min_prob": 1e-06,
+      "decoder_trials": 50
+    },
+    "continuity": {
+      "max_speed_mps": 40.0,
+      "slack_m": 25.0
+    },
+    "api": {
+      "host": "0.0.0.0",
+      "port": 8000,
+      "cors_origins": [
+        "*"
+      ],
+      "serve_dir": null,
+      "network_context_m": 120.0,
+      "log_file": "results\\api_runs\\server.log"
+    }
+  },
+  "git": {
+    "commit": "8e61cce36c3539c2c0d6876607979fb1f813ea48",
+    "dirty": true
+  },
+  "command": "src\\waypoint\\__main__.py compare",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "features": [
+    "dist_m",
+    "dist_rank",
+    "dist_gap_m",
+    "offset_frac",
+    "arc_length_m",
+    "dist_to_endpoint_m",
+    "bearing_diff_deg",
+    "heading_valid",
+    "along_speed_mps",
+    "turn_deg",
+    "speed_mps",
+    "dt_prev_s",
+    "dt_next_s",
+    "prev_dist_m",
+    "next_dist_m",
+    "window_mean_dist_m",
+    "n_candidates",
+    "n_dense",
+    "from_in_degree",
+    "to_out_degree",
+    "is_two_way"
+  ],
+  "probe_trips": [
+    "00000004",
+    "00000008",
+    "00000010",
+    "00000012",
+    "00000024",
+    "00000026",
+    "00000046",
+    "00000075",
+    "00000079",
+    "00000081",
+    "00000083",
+    "00000085",
+    "00000090",
+    "00000092",
+    "00000096",
+    "00000099"
+  ],
+  "selection": {
+    "model": "xgboost",
+    "primary_metric": "cv_top1",
+    "rule": "highest CV Top-1; among models within 0.25 pp of the best, lowest CV log loss, then fastest inference",
+    "best_cv_top1": 0.8785657884272098,
+    "shortlist": [
+      {
+        "model": "xgboost",
+        "cv_top1": 0.8785657884272098,
+        "cv_top1_std": 0.04966707667219032,
+        "cv_log_loss": 0.07147108771260124,
+        "inference_ms_per_1k_rows": 1.1809762108940507
+      },
+      {
+        "model": "catboost",
+        "cv_top1": 0.8780600837405842,
+        "cv_top1_std": 0.04948532057016577,
+        "cv_log_loss": 0.07210977099757654,
+        "inference_ms_per_1k_rows": 0.1471268719311592
+      },
+      {
+        "model": "lightgbm",
+        "cv_top1": 0.8781833212433963,
+        "cv_top1_std": 0.04992197838745757,
+        "cv_log_loss": 0.0723669210851423,
+        "inference_ms_per_1k_rows": 4.928885076845031
+      }
+    ]
+  }
+}

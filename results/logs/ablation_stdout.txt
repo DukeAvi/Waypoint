@@ -1,0 +1,30 @@
+2026-12-11 16:58:06,759 INFO waypoint: running stage ablation
+2026-12-11 16:58:08,325 INFO waypoint.runlog: stage ablation started (config 0dcb6ae48f0a)
+2026-12-11 16:58:53,798 INFO waypoint.experiments.ablation: ablation baseline all: top1 0.8736 ll 0.0872
+2026-12-11 16:59:30,591 INFO waypoint.experiments.ablation: ablation drop_group geometry: top1 0.8332 ll 0.1120
+2026-12-11 17:00:18,093 INFO waypoint.experiments.ablation: ablation drop_group heading: top1 0.6211 ll 0.1654
+2026-12-11 17:01:05,832 INFO waypoint.experiments.ablation: ablation drop_group motion: top1 0.8710 ll 0.0983
+2026-12-11 17:01:43,686 INFO waypoint.experiments.ablation: ablation drop_group context: top1 0.8661 ll 0.0913
+2026-12-11 17:02:21,865 INFO waypoint.experiments.ablation: ablation drop_group topology: top1 0.8697 ll 0.0922
+2026-12-11 17:03:01,572 INFO waypoint.experiments.ablation: ablation drop_feature dist_m: top1 0.8718 ll 0.0919
+2026-12-11 17:03:43,824 INFO waypoint.experiments.ablation: ablation drop_feature dist_rank: top1 0.8721 ll 0.0949
+2026-12-11 17:04:32,567 INFO waypoint.experiments.ablation: ablation drop_feature dist_gap_m: top1 0.8732 ll 0.0879
+2026-12-11 17:05:13,608 INFO waypoint.experiments.ablation: ablation drop_feature offset_frac: top1 0.8743 ll 0.0928
+2026-12-11 17:05:59,896 INFO waypoint.experiments.ablation: ablation drop_feature arc_length_m: top1 0.8733 ll 0.0887
+2026-12-11 17:06:42,660 INFO waypoint.experiments.ablation: ablation drop_feature dist_to_endpoint_m: top1 0.8741 ll 0.0845
+2026-12-11 17:07:24,429 INFO waypoint.experiments.ablation: ablation drop_feature bearing_diff_deg: top1 0.8641 ll 0.0931
+2026-12-11 17:08:07,637 INFO waypoint.experiments.ablation: ablation drop_feature heading_valid: top1 0.8726 ll 0.0930
+2026-12-11 17:08:50,115 INFO waypoint.experiments.ablation: ablation drop_feature along_speed_mps: top1 0.8736 ll 0.0872
+2026-12-11 17:09:31,960 INFO waypoint.experiments.ablation: ablation drop_feature turn_deg: top1 0.8732 ll 0.0866
+2026-12-11 17:10:12,052 INFO waypoint.experiments.ablation: ablation drop_feature speed_mps: top1 0.8731 ll 0.0912
+2026-12-11 17:10:55,514 INFO waypoint.experiments.ablation: ablation drop_feature dt_prev_s: top1 0.8737 ll 0.0896
+2026-12-11 17:11:38,770 INFO waypoint.experiments.ablation: ablation drop_feature dt_next_s: top1 0.8730 ll 0.0926
+2026-12-11 17:12:24,359 INFO waypoint.experiments.ablation: ablation drop_feature prev_dist_m: top1 0.8730 ll 0.0915
+2026-12-11 17:13:07,812 INFO waypoint.experiments.ablation: ablation drop_feature next_dist_m: top1 0.8724 ll 0.0892
+2026-12-11 17:13:48,735 INFO waypoint.experiments.ablation: ablation drop_feature window_mean_dist_m: top1 0.8705 ll 0.0878
+2026-12-11 17:14:31,501 INFO waypoint.experiments.ablation: ablation drop_feature n_candidates: top1 0.8730 ll 0.0936
+2026-12-11 17:15:12,517 INFO waypoint.experiments.ablation: ablation drop_feature n_dense: top1 0.8729 ll 0.0922
+2026-12-11 17:15:53,330 INFO waypoint.experiments.ablation: ablation drop_feature from_in_degree: top1 0.8721 ll 0.0958
+2026-12-11 17:16:36,243 INFO waypoint.experiments.ablation: ablation drop_feature to_out_degree: top1 0.8722 ll 0.0921
+2026-12-11 17:17:21,229 INFO waypoint.experiments.ablation: ablation drop_feature is_two_way: top1 0.8711 ll 0.0977
+2026-12-11 17:17:21,750 INFO waypoint.runlog: stage ablation ok in 1153.4s -> results\logs\20261211T112808Z_ablation.json

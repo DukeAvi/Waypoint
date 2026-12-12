@@ -1,0 +1,93 @@
+# Waypoint configuration. Paths are relative to the waypoint/ project root.
+# Environment overrides: WAYPOINT_DATA_ROOT, WAYPOINT_SERVE_DIR,
+# WAYPOINT_API_HOST, WAYPOINT_API_PORT, WAYPOINT_CONFIG (alternate file).
+
+seed: 20261211
+
+paths:
+  data_root: "data"   # holds train/ and student_test/; override with WAYPOINT_DATA_ROOT
+  train_split: train
+  dev_split: student_test
+  results: results
+  artifacts: artifacts
+
+crs:
+  # "auto" picks the UTM zone of each trip's GPS centroid.
+  epsg: auto
+
+loading:
+  # Fixes outside these bounds are dropped and reported.
+  lon_range: [-180.0, 180.0]
+  lat_range: [-80.0, 84.0]
+
+candidates:
+  radius_m: 30.0          # chosen in results/candidates/ (see docs/DECISIONS.md)
+  k_nearest: 8
+  densify_step_m: 8.0
+  fallback_search_m: 250.0
+  study_radii_m: [5, 10, 15, 20, 25, 30, 40, 50, 75, 100]
+  study_k: [1, 2, 3, 4, 6, 8, 10, 12, 16]
+
+reference:
+  # A fix whose aligned reference arc is further than this is not used as a
+  # training label or as a scored fix (docs/DATA_NOTES.md).
+  far_threshold_m: 30.0
+  # Trips with a larger share of far fixes have an incomplete .route and are
+  # left out of training and scoring entirely.
+  max_trip_far_frac: 0.25
+
+features:
+  heading_min_displacement_m: 4.0
+  heading_max_window: 5
+  context_window: 3
+  density_radius_m: 20.0
+  # Groups kept after ablation (results/ablation/). All groups by default.
+  groups: [geometry, heading, motion, context, topology]
+
+cv:
+  n_splits: 5
+  seeds: [11, 23, 47]
+  bootstrap_resamples: 2000
+
+comparison:
+  knn_max_train_rows: 150000
+  models: [logistic, gaussian_nb, sgd, knn, decision_tree, random_forest,
+           extra_trees, hist_gb, lightgbm, xgboost, catboost, mlp_shallow, mlp_deep]
+
+selection:
+  # Filled by the comparison stage; tuning reads it.
+  model: lightgbm
+
+tuning:
+  n_trials: 24             # stopped early at 24 finished trials; see DECISIONS D10
+  timeout_s: 7200
+  parallel_trials: 3       # trials run concurrently (threads); see DECISIONS D10
+  threads_per_trial: 4     # model threads per trial, so 3 x 4 = 12 logical cores
+
+hmm:
+  emission_weight: 1.0
+  distance_weight: 0.0
+  sigma_m: 10.0
+  beta_m: 5.0
+  disconnected_log_penalty: -25.0
+  gap_reset_s: 60.0
+  max_route_factor: 3.0
+  route_slack_m: 60.0
+  max_route_m: 3000.0
+  backtrack_tolerance_m: 10.0
+  min_prob: 1.0e-6
+  decoder_trials: 50
+
+continuity:
+  max_speed_mps: 40.0
+  slack_m: 25.0
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  cors_origins: ["*"]
+  # Trips the server offers. Defaults to the dev split; point it at the
+  # any other trip folder.
+  serve_dir: null
+  network_context_m: 120.0
+  log_file: results/api_runs/server.log

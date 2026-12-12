@@ -1,0 +1,30 @@
+{
+  "train": {
+    "trips": 80,
+    "trips_usable": 78,
+    "fixes": 208417,
+    "fixes_reliable": 178843,
+    "candidate_rows": 1820107,
+    "candidate_rows_reliable": 1571329,
+    "positive_rate_reliable": 0.11381639363876056,
+    "mean_candidates_per_fix": 8.733006424619873,
+    "fixes_without_candidates": 0,
+    "miss_rate_usable_trips": 0.006848193822983739,
+    "miss_rate_reliable_fixes": 0.0,
+    "feature_nan_cells": 0
+  },
+  "student_test": {
+    "trips": 10,
+    "trips_usable": 10,
+    "fixes": 19160,
+    "fixes_reliable": 19012,
+    "candidate_rows": 169055,
+    "candidate_rows_reliable": 167864,
+    "positive_rate_reliable": 0.11325835199923748,
+    "mean_candidates_per_fix": 8.823329853862212,
+    "fixes_without_candidates": 0,
+    "miss_rate_usable_trips": 0.0013048016701461274,
+    "miss_rate_reliable_fixes": 0.0,
+    "feature_nan_cells": 0
+  }
+}

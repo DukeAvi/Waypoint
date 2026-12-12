@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waypoint</title>
+  <link rel="icon" href="data:,">
+  <script>
+    // Set the theme before first paint so the page never flashes the wrong colours.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("waypoint.theme"); } catch (_) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Waypoint<span class="brand-sub">map matching</span></div>
+    <div class="topbar-right">
+      <button id="conn-toggle" class="conn" type="button" aria-expanded="false" aria-controls="api-form">
+        <span class="dot" aria-hidden="true"></span><span id="conn-label">not connected</span>
+      </button>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark theme" title="Switch theme">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </button>
+    </div>
+    <form id="api-form" class="api-form" autocomplete="off" hidden>
+      <label for="api-base">API address</label>
+      <input id="api-base" type="url" placeholder="http://192.168.1.20:8000" spellcheck="false">
+      <button type="submit" class="btn">Connect</button>
+    </form>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <section class="trips">
+        <div class="section-head">
+          <h2>Trips</h2><span id="trip-count" class="muted"></span>
+        </div>
+        <input id="trip-filter" class="filter" type="search" placeholder="Filter by id" aria-label="Filter trips" spellcheck="false">
+        <ul id="trip-list" class="trip-list" role="listbox" aria-label="Trips"></ul>
+        <p id="trip-empty" class="muted small">Connecting…</p>
+      </section>
+
+      <section id="error-box" class="error" role="alert" hidden>
+        <p id="error-text"></p>
+        <button id="retry-btn" type="button" class="btn btn-small">Try again</button>
+      </section>
+
+      <section id="result" class="result" hidden aria-live="polite">
+        <div class="section-head">
+          <h2>Result</h2><span id="result-trip" class="mono muted"></span>
+        </div>
+        <div class="headline">
+          <div class="big" id="m-acc">–</div>
+          <div class="headline-sub">
+            <span>matched to the right road</span>
+            <span id="m-delta" class="delta"></span>
+          </div>
+        </div>
+        <div class="bars">
+          <div class="bar-row">
+            <span>Route continuity</span><span id="m-cont" class="num">–</span>
+            <div class="bar"><i id="b-cont"></i></div>
+          </div>
+          <div class="bar-row">
+            <span>Route F1</span><span id="m-f1" class="num">–</span>
+            <div class="bar"><i id="b-f1"></i></div>
+          </div>
+        </div>
+        <p id="m-note" class="muted small"></p>
+        <details class="details">
+          <summary>Details</summary>
+          <table><tbody id="m-details"></tbody></table>
+        </details>
+      </section>
+
+      <p id="hint" class="hint muted small">Pick a trip to run the model on it.</p>
+    </aside>
+
+    <section class="map-wrap">
+      <div id="progress" class="progress" hidden><i></i></div>
+      <div id="map" aria-label="Map of the GPS track and the predicted route"></div>
+      <div id="map-status" class="map-status" hidden></div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+2026-12-11 22:31:30,215 INFO waypoint: running stage tune
+2026-12-11 22:31:32,269 INFO waypoint.runlog: stage tune started (config 1b0f180f84d3)
+[I 2026-12-11 22:31:33,578] Using an existing study with `study_name='xgboost_cv_top1'` instead of creating a new one.
+2026-12-11 22:31:33,602 WARNING waypoint.experiments.tune: marked interrupted trial 25 as FAIL
+2026-12-11 22:31:33,602 WARNING waypoint.experiments.tune: marked interrupted trial 26 as FAIL
+2026-12-11 22:31:33,602 WARNING waypoint.experiments.tune: marked interrupted trial 27 as FAIL
+2026-12-11 22:38:14,871 INFO waypoint.experiments.compare: xgboost seed 11: cv top1 0.8785 test top1 0.8860 fit 81.5s
+2026-12-11 22:45:12,754 INFO waypoint.experiments.compare: xgboost seed 23: cv top1 0.8786 test top1 0.8847 fit 80.6s
+2026-12-11 22:55:41,687 INFO waypoint.experiments.compare: xgboost seed 47: cv top1 0.8782 test top1 0.8862 fit 173.2s
+2026-12-11 23:00:21,069 INFO waypoint.runlog: stage tune ok in 1728.8s -> results\logs\20261211T170132Z_tune.json

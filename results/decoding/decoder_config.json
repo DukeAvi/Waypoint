@@ -1,0 +1,31 @@
+{
+  "params": {
+    "emission_weight": 1.0,
+    "distance_weight": 0.2341837391734689,
+    "sigma_m": 5.141080956441052,
+    "beta_m": 2.590883889890717,
+    "disconnected_log_penalty": -30.48111271535783,
+    "gap_reset_s": 171.2830558521023,
+    "max_route_factor": 3.0989046511657876,
+    "route_slack_m": 29.47715807017845,
+    "max_route_m": 3000.0,
+    "backtrack_tolerance_m": 10.0,
+    "min_prob": 1e-06
+  },
+  "tuning": {
+    "params": {
+      "beta_m": 2.590883889890717,
+      "distance_weight": 0.2341837391734689,
+      "sigma_m": 5.141080956441052,
+      "disconnected_log_penalty": -30.48111271535783,
+      "gap_reset_s": 171.2830558521023,
+      "max_route_factor": 3.0989046511657876,
+      "route_slack_m": 29.47715807017845
+    },
+    "train_oof_accuracy": 0.9274279675469546,
+    "start_config_accuracy": 0.9258176165687223,
+    "trials": 50,
+    "search_s_this_run": 184.75295090675354,
+    "lattice_build_s": 24.866878032684326
+  }
+}

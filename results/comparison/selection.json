@@ -1,0 +1,29 @@
+{
+  "model": "xgboost",
+  "primary_metric": "cv_top1",
+  "rule": "highest CV Top-1; among models within 0.25 pp of the best, lowest CV log loss, then fastest inference",
+  "best_cv_top1": 0.8785657884272098,
+  "shortlist": [
+    {
+      "model": "xgboost",
+      "cv_top1": 0.8785657884272098,
+      "cv_top1_std": 0.04966707667219032,
+      "cv_log_loss": 0.07147108771260124,
+      "inference_ms_per_1k_rows": 1.1809762108940507
+    },
+    {
+      "model": "catboost",
+      "cv_top1": 0.8780600837405842,
+      "cv_top1_std": 0.04948532057016577,
+      "cv_log_loss": 0.07210977099757654,
+      "inference_ms_per_1k_rows": 0.1471268719311592
+    },
+    {
+      "model": "lightgbm",
+      "cv_top1": 0.8781833212433963,
+      "cv_top1_std": 0.04992197838745757,
+      "cv_log_loss": 0.0723669210851423,
+      "inference_ms_per_1k_rows": 4.928885076845031
+    }
+  ]
+}

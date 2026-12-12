@@ -1,0 +1,20 @@
+# Runtime and pipeline dependencies, pinned to the versions the results were produced with (Python 3.12).
+branca==0.8.2
+catboost==1.2.10
+fastapi==0.167.0
+folium==1.0.0
+httpx==0.29.0
+joblib==1.6.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.5
+optuna==5.1.0
+pandas==3.1.2
+pyarrow==26.0.1
+pydantic==2.14.4
+pyproj==3.8.0
+PyYAML==6.0.4
+scikit-learn==1.10.0
+scipy==1.18.1
+uvicorn==0.56.0
+xgboost==3.4.1

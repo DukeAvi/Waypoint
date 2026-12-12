@@ -1,0 +1,48 @@
+2026-12-11 17:17:27,284 INFO waypoint: running stage compare
+2026-12-11 17:17:29,262 INFO waypoint.runlog: stage compare started (config 7d2cb531c37e)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+2026-12-11 17:17:58,220 INFO waypoint.experiments.compare: logistic seed 11: cv top1 0.8660 test top1 0.8586 fit 2.9s
+2026-12-11 17:18:05,116 INFO waypoint.experiments.compare: gaussian_nb seed 11: cv top1 0.8284 test top1 0.8078 fit 0.3s
+2026-12-11 17:18:37,977 INFO waypoint.experiments.compare: sgd seed 11: cv top1 0.8653 test top1 0.8590 fit 5.3s
+2026-12-11 17:19:12,364 INFO waypoint.experiments.compare: sgd seed 23: cv top1 0.8654 test top1 0.8584 fit 5.7s
+2026-12-11 17:19:45,276 INFO waypoint.experiments.compare: sgd seed 47: cv top1 0.8655 test top1 0.8584 fit 5.7s
+2026-12-11 17:24:53,961 INFO waypoint.experiments.compare: knn seed 11: cv top1 0.8487 test top1 0.8505 fit 0.0s
+2026-12-11 17:26:51,903 INFO waypoint.experiments.compare: decision_tree seed 11: cv top1 0.8690 test top1 0.8674 fit 23.6s
+2026-12-11 17:35:17,675 INFO waypoint.experiments.compare: random_forest seed 11: cv top1 0.8754 test top1 0.8756 fit 103.2s
+2026-12-11 17:43:48,013 INFO waypoint.experiments.compare: random_forest seed 23: cv top1 0.8752 test top1 0.8762 fit 102.5s
+2026-12-11 17:52:18,709 INFO waypoint.experiments.compare: random_forest seed 47: cv top1 0.8749 test top1 0.8757 fit 103.1s
+2026-12-11 17:55:45,851 INFO waypoint.experiments.compare: extra_trees seed 11: cv top1 0.8700 test top1 0.8629 fit 39.0s
+2026-12-11 17:59:10,908 INFO waypoint.experiments.compare: extra_trees seed 23: cv top1 0.8694 test top1 0.8635 fit 38.7s
+2026-12-11 18:02:38,091 INFO waypoint.experiments.compare: extra_trees seed 47: cv top1 0.8692 test top1 0.8637 fit 39.4s
+2026-12-11 18:04:17,469 INFO waypoint.experiments.compare: hist_gb seed 11: cv top1 0.8728 test top1 0.8728 fit 16.4s
+.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-11 18:05:56,806 INFO waypoint.experiments.compare: lightgbm seed 11: cv top1 0.8780 test top1 0.8803 fit 16.2s
+2026-12-11 18:07:30,923 INFO waypoint.experiments.compare: lightgbm seed 23: cv top1 0.8783 test top1 0.8811 fit 15.6s
+2026-12-11 18:09:04,529 INFO waypoint.experiments.compare: lightgbm seed 47: cv top1 0.8782 test top1 0.8824 fit 15.8s
+2026-12-11 18:11:20,894 INFO waypoint.experiments.compare: xgboost seed 11: cv top1 0.8786 test top1 0.8824 fit 23.7s
+2026-12-11 18:13:29,569 INFO waypoint.experiments.compare: xgboost seed 23: cv top1 0.8786 test top1 0.8827 fit 24.0s
+2026-12-11 18:15:39,381 INFO waypoint.experiments.compare: xgboost seed 47: cv top1 0.8784 test top1 0.8845 fit 23.6s
+2026-12-11 18:19:41,438 INFO waypoint.experiments.compare: catboost seed 11: cv top1 0.8780 test top1 0.8796 fit 46.1s
+2026-12-11 18:23:40,784 INFO waypoint.experiments.compare: catboost seed 23: cv top1 0.8780 test top1 0.8810 fit 45.6s
+2026-12-11 18:27:39,893 INFO waypoint.experiments.compare: catboost seed 47: cv top1 0.8782 test top1 0.8800 fit 45.7s
+2026-12-11 18:30:04,783 INFO waypoint.experiments.compare: mlp_shallow seed 11: cv top1 0.8681 test top1 0.8705 fit 28.8s
+2026-12-11 18:32:29,892 INFO waypoint.experiments.compare: mlp_shallow seed 23: cv top1 0.8694 test top1 0.8736 fit 29.2s
+2026-12-11 18:34:48,383 INFO waypoint.experiments.compare: mlp_shallow seed 47: cv top1 0.8681 test top1 0.8666 fit 29.6s
+2026-12-11 18:46:15,592 INFO waypoint.experiments.compare: mlp_deep seed 11: cv top1 0.8709 test top1 0.8792 fit 115.4s
+2026-12-11 18:55:20,433 INFO waypoint.experiments.compare: mlp_deep seed 23: cv top1 0.8699 test top1 0.8756 fit 194.7s
+2026-12-11 19:01:58,437 INFO waypoint.experiments.compare: mlp_deep seed 47: cv top1 0.8718 test top1 0.8773 fit 80.5s
+2026-12-11 19:04:09,860 INFO waypoint.experiments.compare: xgboost seed 11: cv top1 0.8786 test top1 0.8824 fit 23.1s
+2026-12-11 19:06:20,969 INFO waypoint.experiments.compare: xgboost seed 11: cv top1 0.8788 test top1 0.8833 fit 23.1s
+2026-12-11 19:06:23,115 INFO waypoint.runlog: stage compare ok in 6533.9s -> results\logs\20261211T114729Z_compare.json

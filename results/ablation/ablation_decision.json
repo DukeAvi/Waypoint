@@ -1,0 +1,16 @@
+{
+  "rule": "keep if removal lowers CV top-1 by >= 0.1 pp or raises CV log loss by >= 1%",
+  "groups_that_earn_place": [
+    "geometry",
+    "heading",
+    "motion",
+    "context",
+    "topology"
+  ],
+  "groups_that_do_not": [],
+  "features_without_individual_effect": [
+    "dist_to_endpoint_m",
+    "along_speed_mps",
+    "turn_deg"
+  ]
+}

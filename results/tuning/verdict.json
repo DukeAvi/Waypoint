@@ -1,0 +1,7 @@
+{
+  "tuning_improved_cv_top1": false,
+  "cv_top1_delta_pp": -0.014890471709505526,
+  "test_top1_delta_pp": 0.23844589382143733,
+  "final_params_source": "untuned defaults",
+  "decided_on": "CV Top-1 on training trips only"
+}

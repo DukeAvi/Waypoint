@@ -1,0 +1,12 @@
+{
+  "trip_id": "00000056",
+  "clf_acc": 0.9145408163265306,
+  "hmm_acc": 0.9630102040816326,
+  "corrected_in_trip": 236,
+  "window_fixes": [
+    2047,
+    2137
+  ],
+  "corrected_in_window": 20,
+  "still_wrong_in_window": 0
+}

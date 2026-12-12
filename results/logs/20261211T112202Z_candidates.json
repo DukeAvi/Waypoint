@@ -1,0 +1,157 @@
+{
+  "stage": "candidates",
+  "status": "ok",
+  "started_utc": "2026-12-11T11:22:02.257930+00:00",
+  "finished_utc": "2026-12-11T11:22:16.947862+00:00",
+  "duration_s": 14.69,
+  "seed": 20261211,
+  "config_hash": "6150bf321d26",
+  "config": {
+    "seed": 20261211,
+    "paths": {
+      "data_root": "..\\..\\input\\Student folder",
+      "train_split": "train",
+      "dev_split": "student_test",
+      "results": "results",
+      "artifacts": "artifacts"
+    },
+    "crs": {
+      "epsg": "auto"
+    },
+    "loading": {
+      "lon_range": [
+        -180.0,
+        180.0
+      ],
+      "lat_range": [
+        -80.0,
+        84.0
+      ]
+    },
+    "candidates": {
+      "radius_m": 30.0,
+      "k_nearest": 6,
+      "densify_step_m": 8.0,
+      "fallback_search_m": 250.0,
+      "study_radii_m": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0,
+        40.0,
+        50.0,
+        75.0,
+        100.0
+      ],
+      "study_k": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        16
+      ]
+    },
+    "reference": {
+      "far_threshold_m": 30.0,
+      "max_trip_far_frac": 0.25
+    },
+    "features": {
+      "heading_min_displacement_m": 4.0,
+      "heading_max_window": 5,
+      "context_window": 3,
+      "density_radius_m": 20.0,
+      "groups": [
+        "geometry",
+        "heading",
+        "motion",
+        "context",
+        "topology"
+      ]
+    },
+    "cv": {
+      "n_splits": 5,
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "bootstrap_resamples": 2000
+    },
+    "comparison": {
+      "knn_max_train_rows": 300000,
+      "models": [
+        "logistic",
+        "gaussian_nb",
+        "sgd",
+        "knn",
+        "decision_tree",
+        "random_forest",
+        "extra_trees",
+        "hist_gb",
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "mlp_shallow",
+        "mlp_deep"
+      ]
+    },
+    "selection": {
+      "model": "lightgbm"
+    },
+    "tuning": {
+      "n_trials": 60,
+      "timeout_s": 7200
+    },
+    "hmm": {
+      "emission_weight": 1.0,
+      "distance_weight": 0.0,
+      "sigma_m": 10.0,
+      "beta_m": 5.0,
+      "disconnected_log_penalty": -25.0,
+      "gap_reset_s": 60.0,
+      "max_route_factor": 3.0,
+      "route_slack_m": 60.0,
+      "max_route_m": 3000.0,
+      "backtrack_tolerance_m": 10.0,
+      "min_prob": 1e-06,
+      "decoder_trials": 50
+    },
+    "continuity": {
+      "max_speed_mps": 50.0,
+      "slack_m": 50.0
+    },
+    "api": {
+      "host": "0.0.0.0",
+      "port": 8000,
+      "cors_origins": [
+        "*"
+      ],
+      "serve_dir": null,
+      "network_context_m": 120.0,
+      "log_file": "results\\api_runs\\server.log"
+    }
+  },
+  "git": {
+    "commit": "8e61cce36c3539c2c0d6876607979fb1f813ea48",
+    "dirty": true
+  },
+  "command": "src\\waypoint\\__main__.py candidates",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "choice": {
+    "radius_m": 50.0,
+    "k_nearest": 12,
+    "miss_rate": 0.005680453999781731,
+    "mean_candidates": 13.63726945323584,
+    "best_miss_rate_on_grid": 0.0046982429335370515,
+    "rule": "smallest mean candidate count with miss rate within 0.1 pp of the grid minimum",
+    "configured_radius_m": 30.0,
+    "configured_k": 6
+  }
+}

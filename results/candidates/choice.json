@@ -1,0 +1,11 @@
+{
+  "radius_m": 30.0,
+  "k_nearest": 8,
+  "miss_rate": 0.006848193822983739,
+  "mean_candidates": 8.754769180399432,
+  "best_miss_rate_on_grid": 0.0046982429335370515,
+  "misses_with_far_reference_frac": 1.0,
+  "rule": "smallest mean candidate count with miss rate within 0.25 pp of the grid minimum",
+  "configured_radius_m": 30.0,
+  "configured_k": 6
+}

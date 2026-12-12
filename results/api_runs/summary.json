@@ -1,0 +1,146 @@
+{
+  "timestamp_utc": "2026-12-12T04:32:25.377650+00:00",
+  "base_url": "http://10.3.0.255:8000",
+  "base_url_kind": "LAN interface",
+  "client_host": "Xanadu",
+  "health": {
+    "status": "ok",
+    "model": "xgboost",
+    "trips_loaded": 10,
+    "serve_dir": "student_test",
+    "uptime_s": 3.5,
+    "version": "1.0.0"
+  },
+  "requests": 14,
+  "ok": 10,
+  "predict_trips": 10,
+  "latency_ms_median": 611.0,
+  "latency_ms_max": 2264.7,
+  "pooled_accuracy": 0.9248949610772144,
+  "error_checks": {
+    "unknown_trip": 404,
+    "invalid_trip_id": 422
+  },
+  "per_trip": [
+    {
+      "trip_id": "00000000",
+      "status": 200,
+      "fixes": 2503,
+      "scored_fixes": 2501,
+      "accuracy": 0.9724,
+      "classifier_only": 0.948,
+      "continuity": 0.9896,
+      "route_f1": 0.9568,
+      "server_ms": 459.38,
+      "client_ms": 603.5
+    },
+    {
+      "trip_id": "00000007",
+      "status": 200,
+      "fixes": 1354,
+      "scored_fixes": 1327,
+      "accuracy": 0.9646,
+      "classifier_only": 0.9254,
+      "continuity": 0.9963,
+      "route_f1": 0.9837,
+      "server_ms": 215.11,
+      "client_ms": 296.9
+    },
+    {
+      "trip_id": "00000009",
+      "status": 200,
+      "fixes": 1049,
+      "scored_fixes": 1031,
+      "accuracy": 0.9302,
+      "classifier_only": 0.8807,
+      "continuity": 0.9876,
+      "route_f1": 0.9584,
+      "server_ms": 432.4,
+      "client_ms": 618.5
+    },
+    {
+      "trip_id": "00000040",
+      "status": 200,
+      "fixes": 2995,
+      "scored_fixes": 2946,
+      "accuracy": 0.9684,
+      "classifier_only": 0.9433,
+      "continuity": 0.989,
+      "route_f1": 0.9936,
+      "server_ms": 661.4,
+      "client_ms": 881.3
+    },
+    {
+      "trip_id": "00000052",
+      "status": 200,
+      "fixes": 262,
+      "scored_fixes": 262,
+      "accuracy": 1.0,
+      "classifier_only": 0.9656,
+      "continuity": 1.0,
+      "route_f1": 0.9894,
+      "server_ms": 71.01,
+      "client_ms": 111.7
+    },
+    {
+      "trip_id": "00000056",
+      "status": 200,
+      "fixes": 3958,
+      "scored_fixes": 3920,
+      "accuracy": 0.963,
+      "classifier_only": 0.9145,
+      "continuity": 0.9937,
+      "route_f1": 0.9898,
+      "server_ms": 1645.87,
+      "client_ms": 2264.7
+    },
+    {
+      "trip_id": "00000065",
+      "status": 200,
+      "fixes": 768,
+      "scored_fixes": 768,
+      "accuracy": 0.8893,
+      "classifier_only": 0.8398,
+      "continuity": 0.9922,
+      "route_f1": 0.9797,
+      "server_ms": 264.47,
+      "client_ms": 429.6
+    },
+    {
+      "trip_id": "00000076",
+      "status": 200,
+      "fixes": 1486,
+      "scored_fixes": 1485,
+      "accuracy": 0.9684,
+      "classifier_only": 0.8997,
+      "continuity": 0.9912,
+      "route_f1": 0.9702,
+      "server_ms": 673.51,
+      "client_ms": 874.2
+    },
+    {
+      "trip_id": "00000077",
+      "status": 200,
+      "fixes": 3911,
+      "scored_fixes": 3898,
+      "accuracy": 0.7966,
+      "classifier_only": 0.7424,
+      "continuity": 0.9627,
+      "route_f1": 0.9225,
+      "server_ms": 1012.84,
+      "client_ms": 1316.2
+    },
+    {
+      "trip_id": "00000091",
+      "status": 200,
+      "fixes": 874,
+      "scored_fixes": 874,
+      "accuracy": 0.9119,
+      "classifier_only": 0.8902,
+      "continuity": 0.9885,
+      "route_f1": 0.9723,
+      "server_ms": 271.62,
+      "client_ms": 367.1
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "stage": "tune",
+  "status": "ok",
+  "started_utc": "2026-12-11T17:01:32.269978+00:00",
+  "finished_utc": "2026-12-11T17:30:20.779869+00:00",
+  "duration_s": 1728.51,
+  "seed": 20261211,
+  "config_hash": "1b0f180f84d3",
+  "config": {
+    "seed": 20261211,
+    "paths": {
+      "data_root": "..\\..\\input\\Student folder",
+      "train_split": "train",
+      "dev_split": "student_test",
+      "results": "results",
+      "artifacts": "artifacts"
+    },
+    "crs": {
+      "epsg": "auto"
+    },
+    "loading": {
+      "lon_range": [
+        -180.0,
+        180.0
+      ],
+      "lat_range": [
+        -80.0,
+        84.0
+      ]
+    },
+    "candidates": {
+      "radius_m": 30.0,
+      "k_nearest": 8,
+      "densify_step_m": 8.0,
+      "fallback_search_m": 250.0,
+      "study_radii_m": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0,
+        40.0,
+        50.0,
+        75.0,
+        100.0
+      ],
+      "study_k": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        16
+      ]
+    },
+    "reference": {
+      "far_threshold_m": 30.0,
+      "max_trip_far_frac": 0.25
+    },
+    "features": {
+      "heading_min_displacement_m": 4.0,
+      "heading_max_window": 5,
+      "context_window": 3,
+      "density_radius_m": 20.0,
+      "groups": [
+        "geometry",
+        "heading",
+        "motion",
+        "context",
+        "topology"
+      ]
+    },
+    "cv": {
+      "n_splits": 5,
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "bootstrap_resamples": 2000
+    },
+    "comparison": {
+      "knn_max_train_rows": 150000,
+      "models": [
+        "logistic",
+        "gaussian_nb",
+        "sgd",
+        "knn",
+        "decision_tree",
+        "random_forest",
+        "extra_trees",
+        "hist_gb",
+        "lightgbm",
+        "xgboost",
+        "catboost",
+        "mlp_shallow",
+        "mlp_deep"
+      ]
+    },
+    "selection": {
+      "model": "lightgbm"
+    },
+    "tuning": {
+      "n_trials": 24,
+      "timeout_s": 7200,
+      "parallel_trials": 3,
+      "threads_per_trial": 4
+    },
+    "hmm": {
+      "emission_weight": 1.0,
+      "distance_weight": 0.0,
+      "sigma_m": 10.0,
+      "beta_m": 5.0,
+      "disconnected_log_penalty": -25.0,
+      "gap_reset_s": 60.0,
+      "max_route_factor": 3.0,
+      "route_slack_m": 60.0,
+      "max_route_m": 3000.0,
+      "backtrack_tolerance_m": 10.0,
+      "min_prob": 1e-06,
+      "decoder_trials": 50
+    },
+    "continuity": {
+      "max_speed_mps": 40.0,
+      "slack_m": 25.0
+    },
+    "api": {
+      "host": "0.0.0.0",
+      "port": 8000,
+      "cors_origins": [
+        "*"
+      ],
+      "serve_dir": null,
+      "network_context_m": 120.0,
+      "log_file": "results\\api_runs\\server.log"
+    }
+  },
+  "git": {
+    "commit": "8e61cce36c3539c2c0d6876607979fb1f813ea48",
+    "dirty": true
+  },
+  "command": "src\\waypoint\\__main__.py tune",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "model": "xgboost",
+  "best": {
+    "model": "xgboost",
+    "best_cv_top1_in_search": 0.8790339051092797,
+    "best_trial": 23,
+    "params": {
+      "n_estimators": 772,
+      "learning_rate": 0.026841776319278636,
+      "max_depth": 11,
+      "min_child_weight": 3.9810085364303833,
+      "subsample": 0.5158655367254964,
+      "colsample_bytree": 0.6106343542109385,
+      "gamma": 0.5160985285138996,
+      "reg_lambda": 1.9484737743141223
+    },
+    "cost": {
+      "trials_total": 24,
+      "trials_complete": 23,
+      "trials_pruned": 1,
+      "search_wall_clock_s_this_run": 0.0,
+      "search_wall_clock_s_all_trials": 11367.519539
+    }
+  },
+  "verdict": {
+    "tuning_improved_cv_top1": false,
+    "cv_top1_delta_pp": -0.014890471709505526,
+    "test_top1_delta_pp": 0.23844589382143733,
+    "final_params_source": "untuned defaults",
+    "decided_on": "CV Top-1 on training trips only"
+  }
+}

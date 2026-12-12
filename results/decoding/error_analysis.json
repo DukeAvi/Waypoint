@@ -1,0 +1,16 @@
+{
+  "errors": 1428,
+  "reverse": 840,
+  "reverse_slow": 455,
+  "reverse_moving": 385,
+  "reverse_moving_pred_heading_closer": 246,
+  "adjacent": 480,
+  "other": 108,
+  "errors_slow": 644,
+  "scored_slow": 1690,
+  "scored": 19012,
+  "error_rate_slow": 0.3810650887573965,
+  "error_rate_moving": 0.04526036254474079,
+  "window_fixes": 3,
+  "slow_threshold_m": 10.0
+}

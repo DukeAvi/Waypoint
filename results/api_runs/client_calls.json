@@ -1,0 +1,136 @@
+[
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "client_latency_ms": 31.4,
+    "request_id": "85cae578fff8"
+  },
+  {
+    "method": "GET",
+    "path": "/trips",
+    "status": 200,
+    "client_latency_ms": 15.2,
+    "request_id": "3576d7372683"
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 603.5,
+    "request_id": "41095189c8d0",
+    "body": {
+      "trip_id": "00000000"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 296.9,
+    "request_id": "d5a713d65169",
+    "body": {
+      "trip_id": "00000007"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 618.5,
+    "request_id": "fa78c2b82c9f",
+    "body": {
+      "trip_id": "00000009"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 881.3,
+    "request_id": "847956c59273",
+    "body": {
+      "trip_id": "00000040"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 111.7,
+    "request_id": "7154013493ec",
+    "body": {
+      "trip_id": "00000052"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 2264.7,
+    "request_id": "b04eb042f91d",
+    "body": {
+      "trip_id": "00000056"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 429.6,
+    "request_id": "ddc07dfab946",
+    "body": {
+      "trip_id": "00000065"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 874.2,
+    "request_id": "caa18219ad53",
+    "body": {
+      "trip_id": "00000076"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 1316.2,
+    "request_id": "5adaa8304060",
+    "body": {
+      "trip_id": "00000077"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 200,
+    "client_latency_ms": 367.1,
+    "request_id": "74c48e964236",
+    "body": {
+      "trip_id": "00000091"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 404,
+    "client_latency_ms": 33.5,
+    "request_id": "4a96345cf4ca",
+    "body": {
+      "trip_id": "does-not-exist"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/predict",
+    "status": 422,
+    "client_latency_ms": 30.6,
+    "request_id": "03a22907ee9c",
+    "body": {
+      "trip_id": "../x"
+    }
+  }
+]
